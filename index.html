@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="it" data-page="landing">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Live TV Player — Il calcio in diretta sul tuo Android</title>
+<meta name="description" content="Serie A, Champions League, Premier League, NBA, Formula 1 e oltre 150 canali sportivi italiani e internazionali in streaming sul tuo telefono. Scarica l'app per Android gratis.">
+<meta name="theme-color" content="#06080d">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://example.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Live TV Player">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Live TV Player — Il calcio in diretta, sempre con te">
+<meta property="og:description" content="Oltre 150 canali sportivi italiani e internazionali sul tuo Android. Serie A, Champions, Premier, NBA e Formula 1. Scarica l'app gratis.">
+<meta property="og:image" content="assets/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Live TV Player — Il calcio in diretta, sempre con te">
+<meta name="twitter:description" content="Oltre 150 canali sportivi italiani e internazionali sul tuo Android. Scarica l'app gratis.">
+<meta name="twitter:image" content="assets/img/og-cover.jpg">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/app-icon.svg">
+<link rel="preload" href="assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="css/styles.css?v=20261128">
+<script>document.documentElement.classList.add('js');</script>
+
+<!-- Настройки: страница загрузки, ссылка на APK, Facebook Pixel ID -->
+<script src="js/config.js?v=20261128"></script>
+
+<!-- Facebook Pixel — ID берётся из js/config.js (ключ fbPixelId) -->
+<script src="js/pixel.js?v=20261128"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Live TV Player",
+  "applicationCategory": "EntertainmentApplication",
+  "operatingSystem": "Android 7.0+",
+  "inLanguage": "it",
+  "description": "App Android per guardare in diretta calcio, sport e oltre 150 canali italiani e internazionali.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Vai al contenuto</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="Live TV Player — home">
+      <img class="brand__mark" src="assets/img/app-icon.svg" alt="" width="38" height="38">
+      <span class="brand__name">Live TV Player<small>Sport in diretta</small></span>
+    </a>
+    <a class="btn btn--sm" href="get.html" data-download="header">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.5.5 0 0 0-.86-.5l-1.86 3.22A11.4 11.4 0 0 0 12 8.2c-1.72 0-3.34.31-4.72.82L5.42 5.8a.5.5 0 0 0-.86.5l1.84 3.18C3.8 10.9 2.1 13.2 2 15.9h20c-.1-2.7-1.8-5-4.4-6.42zM7 13.4a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm10 0a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg>
+      Scarica
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <span class="eyebrow"><i class="dot" aria-hidden="true"></i>Ora in diretta</span>
+
+        <h1>Il calcio in diretta, <span class="hl">sempre con te.</span></h1>
+
+        <p class="hero__lede">
+          Serie A, Champions League, Premier League, NBA, Formula 1 e molto altro:
+          oltre 150 canali sportivi italiani e internazionali in streaming sul tuo
+          telefono. Un tocco e sei allo stadio.
+        </p>
+
+        <div class="hero__cta" data-cta-anchor>
+          <a class="btn btn--block" href="get.html" data-download="hero">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.5.5 0 0 0-.86-.5l-1.86 3.22A11.4 11.4 0 0 0 12 8.2c-1.72 0-3.34.31-4.72.82L5.42 5.8a.5.5 0 0 0-.86.5l1.84 3.18C3.8 10.9 2.1 13.2 2 15.9h20c-.1-2.7-1.8-5-4.4-6.42zM7 13.4a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm10 0a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg>
+            Scarica l'app per Android
+          </a>
+
+          <p class="btn-note">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>APK gratuito</span>
+            <span>Android 7.0+</span>
+            <span>19 MB</span>
+          </p>
+        </div>
+
+        <ul class="hero__trust">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="13" rx="2.5"/><path d="M8 21h8" stroke-linecap="round"/></svg>HD e Full HD</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 12h17M12 3.2c2.6 2.6 2.6 15 0 17.6-2.6-2.6-2.6-15 0-17.6z"/></svg>In italiano</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12" stroke-linecap="round"/><path d="M7.5 10.5L12 15l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 20h14" stroke-linecap="round"/></svg>Download diretto</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5c4.4 0 8 3.6 8 8M4 13c0-4.4 3.6-8 8-8" stroke-linecap="round"/><circle cx="12" cy="13" r="3"/><path d="M12 21v-3" stroke-linecap="round"/></svg>Senza account</li>
+        </ul>
+      </div>
+
+      <!-- телефон с трансляцией -->
+      <div class="hero__visual">
+        <div class="phone">
+          <div class="phone__screen">
+            <div class="player">
+              <img src="assets/img/screen-serie-a.jpg"
+                   srcset="assets/img/screen-serie-a-s.jpg 720w, assets/img/screen-serie-a.jpg 1200w"
+                   sizes="(min-width: 820px) 300px, 78vw"
+                   width="1200" height="675" alt="Partita di Serie A trasmessa in diretta sull'app" fetchpriority="high">
+              <div class="player__top">
+                <span class="badge-live"><i aria-hidden="true"></i>LIVE</span>
+                <span class="player__ch"><img src="assets/logos/sky-sport-serie-a-it.png" alt="Sky Sport Serie A" width="60" height="9"></span>
+              </div>
+              <div class="player__score"><span>INT</span><b>2 &ndash; 1</b><span>MIL</span></div>
+              <div class="player__bottom">
+                <div class="player__bar"><i></i></div>
+                <div class="player__meta"><span>72:14</span><span>HD · 1080p</span></div>
+              </div>
+            </div>
+
+            <div class="appgrid">
+              <div class="appgrid__head"><b>Sport</b><em>Canali in diretta</em></div>
+              <div class="appgrid__tabs" aria-hidden="true">
+                <span class="on">Calcio</span><span>Motori</span><span>Basket</span><span>Tennis</span>
+              </div>
+              <div class="appgrid__grid">
+                <div class="tile"><img src="assets/logos/sky-sport-calcio-it.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/dazn-channel-it.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/sky-sport-f1-it.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/bein-sports-fr.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/sky-sport-nba-it.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/rai-sport-it.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/espn-us.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/sky-sport-tennis-it.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/sky-sport-serie-a-it.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/sportitalia-it.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/sky-sport-motogp-it.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/tv8-it.png" alt="" loading="lazy"></div>
+              </div>
+              <div class="appgrid__live" aria-hidden="true">
+                <b>In diretta ora</b>
+                <div class="live-row"><i></i><span>Roma &ndash; Lazio</span><em>2&deg; tempo</em></div>
+                <div class="live-row"><i></i><span>Barcellona &ndash; Atletico</span><em>68'</em></div>
+              </div>
+              <div class="phone__nav" aria-hidden="true">
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M6.5 7.5a7 7 0 0 0 0 9M17.5 16.5a7 7 0 0 0 0-9" stroke-linecap="round"/></svg>
+                  Live
+                </span>
+                <span class="on">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.3l2.6 5.2 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 8.3l5.8-.8z"/></svg>
+                  Sport
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4.5" width="18" height="13" rx="2"/><path d="M8 21h8" stroke-linecap="round"/></svg>
+                  Categorie
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="float-chip" aria-hidden="true">
+          <span class="float-chip__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h3l2.5-6 3.5 12 2.5-6H21" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span><b>150+ canali</b><small>sport senza interruzioni</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LIVE TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__label"><i></i>Ora in onda</div>
+    <div class="ticker__viewport">
+      <div class="ticker__track">
+        <div class="ticker__item"><span class="lg">Serie A</span><b>Inter &ndash; Milan</b> 2&ndash;1</div>
+        <div class="ticker__item"><span class="lg">Champions</span><b>Real Madrid &ndash; City</b> 1&ndash;1</div>
+        <div class="ticker__item"><span class="lg">Premier</span><b>Chelsea &ndash; Liverpool</b></div>
+        <div class="ticker__item"><span class="lg">NBA</span><b>Lakers &ndash; Celtics</b></div>
+        <div class="ticker__item"><span class="lg">Formula 1</span><b>GP di Monza &mdash; gara</b></div>
+        <div class="ticker__item"><span class="lg">MotoGP</span><b>Mugello &mdash; warm up</b></div>
+        <div class="ticker__item"><span class="lg">Tennis</span><b>ATP Finals &mdash; semifinale</b></div>
+        <div class="ticker__item"><span class="lg">LaLiga</span><b>Barcellona &ndash; Atletico</b></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CHANNELS ================= -->
+  <section class="channels" id="canali">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">I canali</span>
+        <h2>Italiani e internazionali, tutti dentro l'app</h2>
+        <p>Sky Sport, DAZN, Rai Sport, Sportitalia, TV8, beIN Sports, ESPN, TNT Sports,
+           NBA TV e molto altro: cambi canale in un secondo, senza cambiare applicazione.</p>
+      </div>
+    </div>
+
+    <div class="marquee" aria-label="Loghi dei canali sportivi disponibili">
+      <div class="marquee__track">
+        <div class="logo-card"><img src="assets/logos/sky-sport-uno-it.png" alt="Sky Sport Uno" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sport-calcio-it.png" alt="Sky Sport Calcio" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sport-football-it.png" alt="Sky Sport Football" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sport-serie-a-it.png" alt="Sky Sport Serie A" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sport-f1-it.png" alt="Sky Sport F1" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sport-motogp-it.png" alt="Sky Sport MotoGP" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sport-tennis-it.png" alt="Sky Sport Tennis" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sport-nba-it.png" alt="Sky Sport NBA" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/zona-dazn-it.png" alt="Zona DAZN" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/dazn-channel-it.png" alt="DAZN Channel" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/rai-sport-it.png" alt="Rai Sport" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sportitalia-it.png" alt="Sportitalia" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/inter-tv-it.png" alt="Inter TV" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/milan-tv-it.png" alt="Milan TV" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sport-max-it.png" alt="Sky Sport Max" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sport-24-it.png" alt="Sky Sport 24" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/tv8-it.png" alt="TV8" loading="lazy"></div>
+      </div>
+    </div>
+
+    <div class="marquee marquee--reverse" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="logo-card"><img src="assets/logos/bein-sports-fr.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/espn-us.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/tnt-sports-1-uk.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/sky-sports-football-uk.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/premier-sports-uk.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/nba-tv-us.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/fox-sports-1-us.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/laliga-es.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/eleven-sports-1-int.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/tsn-1-ca.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/wwe-us.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/nfl-network-us.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/canale5-it.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/italia1-it.png" alt="" loading="lazy"></div>
+        <div class="logo-card"><img src="assets/logos/nove-it.png" alt="" loading="lazy"></div>
+      </div>
+    </div>
+
+    <p class="channels__more wrap reveal">&hellip;e <b>centinaia di altri canali</b>, divisi per paese, categoria e qualità dello streaming.</p>
+  </section>
+
+  <!-- ================= WHAT YOU CAN WATCH ================= -->
+  <section class="section" id="eventi">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Cosa puoi guardare</span>
+        <h2>Ogni sport ha il suo canale. Ogni partita il suo posto.</h2>
+      </div>
+
+      <div class="cards reveal">
+        <article class="card">
+          <span class="card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/><path d="M12 7.4l3.4 2.5-1.3 4h-4.2l-1.3-4z" stroke-linejoin="round"/>
+              <path d="M12 3v4.4M3.4 9.6l4 3.2M20.6 9.6l-4 3.2M7.6 20.2l2-5.1M16.4 20.2l-2-5.1" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <h3>Calcio italiano</h3>
+          <p>Serie A, Serie B, Coppa Italia e le partite delle squadre italiane, in diretta.</p>
+        </article>
+
+        <article class="card">
+          <span class="card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M8 4h8v4.5a4 4 0 0 1-8 0z" stroke-linejoin="round"/>
+              <path d="M8 5.2H5.4v1.6A3.4 3.4 0 0 0 8.8 10.2M16 5.2h2.6v1.6a3.4 3.4 0 0 1-3.4 3.4" stroke-linecap="round"/>
+              <path d="M12 12.5V16M9 20h6M10 16h4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <h3>Coppe europee</h3>
+          <p>Champions League, Europa League e Conference: tutte le notti di coppa.</p>
+        </article>
+
+        <article class="card">
+          <span class="card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/><path d="M3.4 10h17.2M3.4 14h17.2" stroke-linecap="round"/>
+              <ellipse cx="12" cy="12" rx="4.2" ry="9"/>
+            </svg>
+          </span>
+          <h3>Campionati esteri</h3>
+          <p>Premier League, LaLiga, Bundesliga, Ligue 1 e i campionati sudamericani.</p>
+        </article>
+
+        <article class="card">
+          <span class="card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M6 21V3.5" stroke-linecap="round"/><path d="M6 4.2h11.5l-2.2 3.5 2.2 3.5H6z" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <h3>Motori</h3>
+          <p>Formula 1, MotoGP e Superbike: prove, sprint e gara, weekend per weekend.</p>
+        </article>
+
+        <article class="card">
+          <span class="card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 3v18M3 12h18" stroke-linecap="round"/>
+              <path d="M6.2 6.2c3.1 2.4 3.1 9.2 0 11.6M17.8 6.2c-3.1 2.4-3.1 9.2 0 11.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <h3>Basket e NBA</h3>
+          <p>NBA, Eurolega e Serie A di basket, anche in notturna dall'America.</p>
+        </article>
+
+        <article class="card">
+          <span class="card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.6"/><path d="M6.4 6.6c3.6 1.4 4.6 5.2 3.1 10.8M13.6 4.1c3.2 3 4 8.6 2.2 15" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <h3>Tennis e altri sport</h3>
+          <p>Tennis, volley, rugby, boxe, MMA e wrestling: ogni evento ha il suo canale.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCREENS ================= -->
+  <section class="section section--tight" id="app">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Dentro l'app</span>
+        <h2>Semplice come accendere la TV</h2>
+        <p>Player integrato, griglia dei canali e lista eventi: tutto quello che serve, niente di più.</p>
+      </div>
+    </div>
+
+    <div class="gallery">
+      <figure class="gallery__item">
+        <div class="phone">
+          <div class="phone__screen">
+            <div class="player" style="aspect-ratio:16/10.2">
+              <img src="assets/img/screen-action.jpg"
+                   srcset="assets/img/screen-action-s.jpg 720w, assets/img/screen-action.jpg 1200w"
+                   sizes="(min-width: 820px) 320px, 78vw"
+                   width="1200" height="675" alt="Partita di Champions League in onda sul player dell'app" loading="lazy">
+              <div class="player__top">
+                <span class="badge-live"><i aria-hidden="true"></i>LIVE</span>
+                <span class="player__ch"><img src="assets/logos/tnt-sports-1-uk.png" alt="TNT Sports 1" width="52" height="12" loading="lazy"></span>
+              </div>
+              <div class="player__score"><span>CHE</span><b>1 &ndash; 1</b><span>LIV</span></div>
+              <div class="player__bottom">
+                <div class="player__bar"><i style="width:84%"></i></div>
+                <div class="player__meta"><span>86:02</span><span>Full HD · 1080p</span></div>
+              </div>
+            </div>
+            <div class="appgrid">
+              <div class="appgrid__head"><b>Player</b><em>Multi-link</em></div>
+              <div class="appgrid__tabs" aria-hidden="true">
+                <span class="on">Link 1 · AQ</span><span>Link 2 · HD</span><span>Link 3</span>
+              </div>
+              <div class="appgrid__grid">
+                <div class="tile"><img src="assets/logos/tnt-sports-1-uk.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/sky-sports-football-uk.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/premier-sports-uk.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/laliga-es.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/eleven-sports-1-int.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/tsn-1-ca.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/wwe-us.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/nfl-network-us.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/bein-sports-fr.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/espn-us.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/nba-tv-us.png" alt="" loading="lazy"></div>
+                <div class="tile"><img src="assets/logos/fox-sports-1-us.png" alt="" loading="lazy"></div>
+              </div>
+              <div class="appgrid__live" aria-hidden="true">
+                <b>In diretta ora</b>
+                <div class="live-row"><i></i><span>Chelsea &ndash; Liverpool</span><em>86'</em></div>
+                <div class="live-row"><i></i><span>Inter &ndash; Milan</span><em>2&deg; tempo</em></div>
+              </div>
+              <div class="phone__nav" aria-hidden="true">
+                <span class="on">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M6.5 7.5a7 7 0 0 0 0 9M17.5 16.5a7 7 0 0 0 0-9" stroke-linecap="round"/></svg>
+                  Live
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.3l2.6 5.2 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 8.3l5.8-.8z"/></svg>
+                  Sport
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4.5" width="18" height="13" rx="2"/><path d="M8 21h8" stroke-linecap="round"/></svg>
+                  Categorie
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="gallery__cap"><b>Player</b>Cambio qualità, fullscreen e multi-link con un tocco.</figcaption>
+      </figure>
+
+      <figure class="gallery__item">
+        <div class="phone">
+          <div class="phone__screen">
+            <div class="appgrid appgrid--head" style="padding-top:30px">
+              <div class="appgrid__head"><b>Eventi live</b><em>Oggi · 42 eventi</em></div>
+              <div class="appgrid__tabs" aria-hidden="true">
+                <span class="on">Tutti</span><span>Calcio</span><span>Basket</span><span>Motori</span>
+              </div>
+            </div>
+            <div class="evlist">
+              <div class="evrow evrow--live">
+                <span class="evrow__ch"><img src="assets/logos/sky-sport-serie-a-it.png" alt="" loading="lazy"></span>
+                <span class="evrow__body"><span class="evrow__teams">Inter &ndash; Milan</span><span class="evrow__comp">Serie A · 2&deg; tempo</span></span>
+                <span class="evrow__time">LIVE</span>
+              </div>
+              <div class="evrow">
+                <span class="evrow__ch"><img src="assets/logos/sky-sports-football-uk.png" alt="" loading="lazy"></span>
+                <span class="evrow__body"><span class="evrow__teams">Chelsea &ndash; Liverpool</span><span class="evrow__comp">Premier League</span></span>
+                <span class="evrow__time">21:00</span>
+              </div>
+              <div class="evrow">
+                <span class="evrow__ch"><img src="assets/logos/dazn-channel-it.png" alt="" loading="lazy"></span>
+                <span class="evrow__body"><span class="evrow__teams">Napoli &ndash; Roma</span><span class="evrow__comp">Serie A</span></span>
+                <span class="evrow__time">18:00</span>
+              </div>
+              <div class="evrow">
+                <span class="evrow__ch"><img src="assets/logos/sky-sport-nba-it.png" alt="" loading="lazy"></span>
+                <span class="evrow__body"><span class="evrow__teams">Lakers &ndash; Celtics</span><span class="evrow__comp">NBA · Regular season</span></span>
+                <span class="evrow__time">21:30</span>
+              </div>
+              <div class="evrow">
+                <span class="evrow__ch"><img src="assets/logos/sky-sport-f1-it.png" alt="" loading="lazy"></span>
+                <span class="evrow__body"><span class="evrow__teams">GP di Monza</span><span class="evrow__comp">Formula 1 · Gara</span></span>
+                <span class="evrow__time">15:00</span>
+              </div>
+              <div class="evrow">
+                <span class="evrow__ch"><img src="assets/logos/sky-sport-tennis-it.png" alt="" loading="lazy"></span>
+                <span class="evrow__body"><span class="evrow__teams">ATP Finals</span><span class="evrow__comp">Tennis · Semifinale</span></span>
+                <span class="evrow__time">22:00</span>
+              </div>
+              <div class="evrow">
+                <span class="evrow__ch"><img src="assets/logos/bein-sports-fr.png" alt="" loading="lazy"></span>
+                <span class="evrow__body"><span class="evrow__teams">Real Madrid &ndash; City</span><span class="evrow__comp">Champions League</span></span>
+                <span class="evrow__time">21:00</span>
+              </div>
+            </div>
+            <div class="phone__nav" aria-hidden="true" style="margin-top:10px">
+              <span class="on">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M6.5 7.5a7 7 0 0 0 0 9M17.5 16.5a7 7 0 0 0 0-9" stroke-linecap="round"/></svg>
+                Live
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.3l2.6 5.2 5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.6 8.3l5.8-.8z"/></svg>
+                Sport
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4.5" width="18" height="13" rx="2"/><path d="M8 21h8" stroke-linecap="round"/></svg>
+                Categorie
+              </span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="gallery__cap"><b>Eventi</b>Tutti gli eventi del giorno, divisi per canale e orario.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= STEPS ================= -->
+  <section class="section section--tight" id="come-funziona">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Installazione</span>
+        <h2>Tre passaggi e sei in diretta</h2>
+      </div>
+
+      <ol class="steps reveal">
+        <li class="step">
+          <span class="step__num" aria-hidden="true"></span>
+          <div>
+            <h3>Scarica l'APK</h3>
+            <p>Tocca il pulsante di download: meno di 20 MB, nessun account da creare.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true"></span>
+          <div>
+            <h3>Consenti l'installazione</h3>
+            <p>Se Android lo chiede, abilita «Installa app sconosciute» per il browser e conferma.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true"></span>
+          <div>
+            <h3>Apri e guarda</h3>
+            <p>Scegli il canale o l'evento e premi play. L'app ricorda i tuoi preferiti.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="strip reveal" style="margin-top:22px">
+        <div>
+          <h3>Pronto a vedere la prossima partita?</h3>
+          <p>Installa Live TV Player sul tuo Android: bastano 30 secondi.</p>
+        </div>
+        <a class="btn" href="get.html" data-download="strip">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.5.5 0 0 0-.86-.5l-1.86 3.22A11.4 11.4 0 0 0 12 8.2c-1.72 0-3.34.31-4.72.82L5.42 5.8a.5.5 0 0 0-.86.5l1.84 3.18C3.8 10.9 2.1 13.2 2 15.9h20c-.1-2.7-1.8-5-4.4-6.42zM7 13.4a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm10 0a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg>
+          Scarica ora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCHEDULE ================= -->
+  <section class="section" id="oggi">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Palinsesto</span>
+        <h2>Oggi in diretta</h2>
+        <p>Un'anteprima di quello che trovi aprendo l'app: eventi divisi per canale e aggiornati in tempo reale.</p>
+      </div>
+
+      <div class="schedule reveal">
+        <div class="match">
+          <span class="match__time">15:00</span>
+          <div>
+            <div class="match__teams">Bologna &ndash; Sampdoria</div>
+            <div class="match__comp">Serie A · Giornata 14</div>
+          </div>
+          <span class="match__ch"><img src="assets/logos/sky-sport-calcio-it.png" alt="Sky Sport Calcio" loading="lazy"></span>
+        </div>
+
+        <div class="match">
+          <span class="match__time">18:00</span>
+          <div>
+            <div class="match__teams">Napoli &ndash; Roma</div>
+            <div class="match__comp">Serie A · Giornata 14</div>
+          </div>
+          <span class="match__ch"><img src="assets/logos/dazn-channel-it.png" alt="DAZN" loading="lazy"></span>
+        </div>
+
+        <div class="match">
+          <span class="match__time is-live"><span class="match__live"><i aria-hidden="true"></i>20:45</span></span>
+          <div>
+            <div class="match__teams">Inter &ndash; Milan</div>
+            <div class="match__comp">Serie A · Derby della Madonnina</div>
+          </div>
+          <span class="match__ch"><img src="assets/logos/sky-sport-serie-a-it.png" alt="Sky Sport Serie A" loading="lazy"></span>
+        </div>
+
+        <div class="match">
+          <span class="match__time">21:00</span>
+          <div>
+            <div class="match__teams">Chelsea &ndash; Liverpool</div>
+            <div class="match__comp">Premier League · 13ª giornata</div>
+          </div>
+          <span class="match__ch"><img src="assets/logos/sky-sports-football-uk.png" alt="Sky Sports Football" loading="lazy"></span>
+        </div>
+
+        <div class="match">
+          <span class="match__time">21:30</span>
+          <div>
+            <div class="match__teams">Lakers &ndash; Celtics</div>
+            <div class="match__comp">NBA · Regular season</div>
+          </div>
+          <span class="match__ch"><img src="assets/logos/sky-sport-nba-it.png" alt="Sky Sport NBA" loading="lazy"></span>
+        </div>
+
+        <div class="match">
+          <span class="match__time">22:00</span>
+          <div>
+            <div class="match__teams">ATP Finals &ndash; Semifinale</div>
+            <div class="match__comp">Tennis · Torino</div>
+          </div>
+          <span class="match__ch"><img src="assets/logos/sky-sport-tennis-it.png" alt="Sky Sport Tennis" loading="lazy"></span>
+        </div>
+
+        <div class="schedule__foot">
+          <span>Orari indicativi · il palinsesto si aggiorna nell'app</span>
+          <a href="get.html" data-download="schedule" style="color:var(--lime);font-weight:600">Scarica &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+  <section class="section section--tight" id="funzioni">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Funzioni</span>
+        <h2>Fatta per guardare, non per configurare</h2>
+      </div>
+
+      <ul class="features reveal">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Player video integrato con gestione multi-link</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Cambio qualità e fullscreen in un tocco</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Funziona in Wi-Fi, 4G e 5G</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Preferiti, cronologia e ricerca canali</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Interfaccia completamente in italiano</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Aggiornamenti con un nuovo download, senza perdere i dati</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= QUOTES ================= -->
+  <section class="section section--tight" id="recensioni">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Chi la usa</span>
+        <h2>La sera, allo stadio, in treno</h2>
+      </div>
+
+      <div class="quotes reveal">
+        <figure class="quote">
+          <div class="quote__stars" aria-label="5 stelle su 5">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+          </div>
+          <p>«Finalmente un'app che accende la partita in due secondi. La uso in treno con il 4G e non si blocca mai.»</p>
+          <footer>
+            <span class="avatar" aria-hidden="true">MR</span>
+            <span><cite>Marco R.</cite><small>Milano</small></span>
+          </footer>
+        </figure>
+
+        <figure class="quote">
+          <div class="quote__stars" aria-label="5 stelle su 5">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+          </div>
+          <p>«Avevo i canali sparsi su mille link: adesso è tutto in una griglia e trovo quello giusto in un attimo.»</p>
+          <footer>
+            <span class="avatar" aria-hidden="true">GD</span>
+            <span><cite>Giulia D.</cite><small>Napoli</small></span>
+          </footer>
+        </figure>
+
+        <figure class="quote">
+          <div class="quote__stars" aria-label="5 stelle su 5">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>
+          </div>
+          <p>«Il player è semplice e il fullscreen funziona subito. Per il calcio della sera è perfetta.»</p>
+          <footer>
+            <span class="avatar" aria-hidden="true">AL</span>
+            <span><cite>Alessandro L.</cite><small>Roma</small></span>
+          </footer>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section section--tight" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Domande frequenti</span>
+        <h2>Prima di scaricare</h2>
+      </div>
+
+      <div class="faq reveal">
+        <details>
+          <summary>L'app è gratuita? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Sì. Il download e l'installazione dell'APK sono gratuiti: non servono codici di attivazione né account.</div>
+        </details>
+        <details>
+          <summary>Su quali dispositivi funziona? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Su smartphone e tablet Android 7.0 o versioni successive. Su Android TV funziona installando lo stesso APK, se il dispositivo lo consente.</div>
+        </details>
+        <details>
+          <summary>È sicuro installare un APK? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">L'app si installa solo da questa pagina. Android mostrerà un avviso perché il file non arriva dal Play Store: è normale, basta confermare l'installazione da browser. Non chiediamo accessi a rubrica, foto o posizione.</div>
+        </details>
+        <details>
+          <summary>Quanta connessione serve per lo streaming? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Consigliamo almeno 8 Mbps per l'HD e 15 Mbps per il Full HD. L'app adatta automaticamente la qualità alla velocità disponibile, così la partita non si interrompe.</div>
+        </details>
+        <details>
+          <summary>Come aggiorno l'app quando esce una nuova versione? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Scarichi di nuovo l'APK da questa pagina e installi sopra la versione precedente: preferiti e impostazioni restano.</div>
+        </details>
+        <details>
+          <summary>I canali sono inclusi nell'app? <span class="plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Live TV Player è un player: mostra i canali e le liste (M3U) che hai già a disposizione. Non vende abbonamenti né fornisce contenuti televisivi.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="section" id="download">
+    <div class="wrap">
+      <div class="final-cta reveal">
+        <img class="app-icon" src="assets/img/app-icon.svg" alt="Icona dell'app Live TV Player" width="74" height="74">
+        <h2>La partita sta per iniziare</h2>
+        <p>Installa Live TV Player e porta lo stadio in tasca. Download gratuito, installazione in meno di un minuto.</p>
+        <a class="btn btn--block" href="get.html" data-download="final">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.5.5 0 0 0-.86-.5l-1.86 3.22A11.4 11.4 0 0 0 12 8.2c-1.72 0-3.34.31-4.72.82L5.42 5.8a.5.5 0 0 0-.86.5l1.84 3.18C3.8 10.9 2.1 13.2 2 15.9h20c-.1-2.7-1.8-5-4.4-6.42zM7 13.4a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm10 0a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg>
+          Scarica l'app per Android
+        </a>
+        <p class="btn-note" style="margin-top:14px">
+          <span>APK 19 MB</span>
+          <span>Android 7.0+</span>
+          <span>Nessun account</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <a class="brand" href="./" aria-label="Live TV Player — home">
+        <img class="brand__mark" src="assets/img/app-icon.svg" alt="" width="34" height="34">
+        <span class="brand__name">Live TV Player<small>Sport in diretta</small></span>
+      </a>
+      <nav class="footer__links" aria-label="Link utili">
+        <a href="#canali">Canali</a>
+        <a href="#oggi">Palinsesto</a>
+        <a href="#faq">FAQ</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+
+    <div class="footer__legal">
+      <p>Live TV Player è un'applicazione indipendente per la riproduzione di contenuti video. Non è affiliata, associata o sponsorizzata da Sky, DAZN, Rai, Mediaset, beIN Sports, ESPN o da altri broadcaster. I loghi e i marchi citati appartengono ai rispettivi titolari e sono mostrati a scopo puramente informativo.</p>
+      <p>Immagini di repertorio: Wikimedia Commons (CC BY-SA 4.0).</p>
+      <p>&copy; <span id="year">2026</span> Live TV Player. Tutti i diritti riservati.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= STICKY MOBILE CTA ================= -->
+<div class="cta-bar" id="cta-bar">
+  <div class="cta-bar__txt">
+    <b>Live TV Player</b>
+    <small>APK 19 MB · Android 7.0+</small>
+  </div>
+  <a class="btn btn--sm" href="get.html" data-download="sticky">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.5.5 0 0 0-.86-.5l-1.86 3.22A11.4 11.4 0 0 0 12 8.2c-1.72 0-3.34.31-4.72.82L5.42 5.8a.5.5 0 0 0-.86.5l1.84 3.18C3.8 10.9 2.1 13.2 2 15.9h20c-.1-2.7-1.8-5-4.4-6.42zM7 13.4a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm10 0a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg>
+    Scarica
+  </a>
+</div>
+
+<!-- noscript-CTA -->
+<noscript>
+  <div class="wrap" style="padding:0 20px 24px">
+    <p style="font-size:.85rem;color:#b9c2d2">Per scaricare l'app attiva JavaScript oppure apri la <a href="get.html" style="color:#d9ff3d">pagina di download</a>.</p>
+  </div>
+</noscript>
+
+<script src="js/lead.js?v=20261128"></script>
+<script src="js/main.js?v=20261128" defer></script>
+</body>
+</html>
